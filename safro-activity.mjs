@@ -2,7 +2,7 @@
 const { DirectSecp256k1HdWallet } = require('@cosmjs/proto-signing');
 const { SigningStargateClient, GasPrice } = require('@cosmjs/stargate');
 
-const MNEMONIC = 'dry plug garage autumn door equal drama sea verify sauce holiday present';
+const MNEMONIC = 'your mnemonic';
 const RPC = 'https://rpc.testnet.safrochain.com';
 const REST = 'https://rest.testnet.safrochain.com';
 const PREFIX = 'addr_safro';
